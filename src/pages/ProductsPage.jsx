@@ -137,7 +137,7 @@ function ProductsPage() {
                     {product.name}
                   </h3>
                   <p className="text-lg sm:text-xl font-bold text-blue-600">
-                    ${product.price || '0.00'}
+                    RS{product.price || '0.00'}
                   </p>
                 </div>
               </div>

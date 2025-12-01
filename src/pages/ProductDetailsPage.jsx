@@ -162,7 +162,7 @@ function ProductDetailsPage() {
                 
                 <div className="mb-4 sm:mb-6">
                   <p className="text-3xl sm:text-4xl font-bold text-blue-600 mb-2">
-                    ${product.price || '0.00'}
+                    RS{product.price || '0.00'}
                   </p>
                 </div>
 
@@ -192,7 +192,9 @@ function ProductDetailsPage() {
               <div className="mt-4 sm:mt-6">
                 <button
                   onClick={handleCall}
-                  className="w-full bg-green-600 hover:bg-green-700 active:bg-green-800 text-white font-semibold py-3 sm:py-4 px-4 sm:px-6 rounded-lg transition-colors duration-200 flex items-center justify-center gap-2 text-base sm:text-lg touch-manipulation"
+                  className="w-full bg-green-600 hover:bg-green-700 
+                  active:bg-green-800 text-white font-semibold py-3 sm:py-4 px-4 sm:px-6 rounded-lg transition-colors duration-200 flex items-center 
+                  justify-center gap-2 text-base sm:text-lg touch-manipulation"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
